@@ -92,5 +92,5 @@ func main() {
 	}else{
 		fmt.Println(fileStats.numberOfLines,fileStats.numberOfWords,fileStats.numberOfBytes)
 	}
-	
+	// comment line
 }
